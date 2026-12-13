@@ -3,7 +3,7 @@
 
 package:
   name: r-dunlin
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2c45575f0fd5c7f7c6dc0cb229d010d7af131daad4bb22a90d11e5305aac76e4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
